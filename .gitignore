@@ -3,6 +3,7 @@
 !/site-v2/
 !/netlify.toml
 !/README.md
+!/docs/
 !/.gitignore
 
 # Never commit these, anywhere in the tree.
