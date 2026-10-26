@@ -1,0 +1,11 @@
+# Allowlist: ignore everything at the root, then publish only these.
+/*
+!/site-v2/
+!/netlify.toml
+!/README.md
+!/.gitignore
+
+# Never commit these, anywhere in the tree.
+.DS_Store
+.env*
+CLAUDE.md

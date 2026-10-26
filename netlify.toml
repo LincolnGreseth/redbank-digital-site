@@ -1,0 +1,28 @@
+# Netlify publishes only the site-v2/ folder.
+[build]
+  publish = "site-v2"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Images can be cached for 30 days. Give a replaced image a new file name so returning visitors see it.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# AquaX screenshots can be cached for 30 days. Brand and About images are left
+# uncached because they get replaced under the same file names.
+[[headers]]
+  for = "/assets/img/work/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
