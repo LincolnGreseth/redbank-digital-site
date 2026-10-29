@@ -15,3 +15,9 @@
   for = "/assets/img/work/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
+
+# Short link for outreach. 302 so it can become a real page later.
+[[redirects]]
+  from = "/app"
+  to = "/services/#redbank-app"
+  status = 302
